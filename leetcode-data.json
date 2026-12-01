@@ -1,13 +1,21 @@
 {
   "username": "Danger_exe_fr",
-  "total": 262,
+  "total": 263,
   "easy": 134,
-  "medium": 99,
+  "medium": 100,
   "hard": 29,
   "current_streak": 38,
   "best_streak": 38,
-  "active_days": 123,
+  "active_days": 125,
   "recent_activity": [
+    {
+      "date": "2026-12-01",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
+      "count": 1
+    },
     {
       "date": "2026-11-29",
       "count": 3
@@ -54,14 +62,6 @@
     },
     {
       "date": "2026-11-18",
-      "count": 1
-    },
-    {
-      "date": "2026-11-17",
-      "count": 1
-    },
-    {
-      "date": "2026-11-16",
       "count": 1
     }
   ],
@@ -1158,5 +1158,5 @@
     ],
     "create-grid-with-exactly-one-path": []
   },
-  "updated": "2026-11-29 23:48 UTC"
+  "updated": "2026-12-01 08:24 UTC"
 }
