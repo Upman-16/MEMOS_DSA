@@ -52,22 +52,22 @@ Every accepted solution here represents one more problem understood, optimized, 
 
 | 📊 Metric | 🔥 Progress |
 | :--- | ---: |
-| **Total Solved** | **266** |
+| **Total Solved** | **267** |
 | 🟢 Easy | **135** |
-| 🟡 Medium | **101** |
+| 🟡 Medium | **102** |
 | 🔴 Hard | **30** |
 | 🔥 Current Streak | **38 days** |
 | 🏆 Best Streak | **38 days** |
-| 📅 Active Days | **128** |
+| 📅 Active Days | **129** |
 
 ### 📈 Difficulty Distribution
 
 ```text
 🟢 Easy      ██████████░░░░░░░░░░  135
-🟡 Medium    ████████░░░░░░░░░░░░  101
+🟡 Medium    ████████░░░░░░░░░░░░  102
 🔴 Hard      ██░░░░░░░░░░░░░░░░░░  30
 
-             TOTAL → 266
+             TOTAL → 267
 ```
 
 ### 🧩 Automatic Topic Statistics
@@ -158,6 +158,7 @@ Linked List              █░░░░░░░░░░░░░░░░░�
 
 | Date | Problems | Activity |
 | :--- | ---: | :--- |
+| 2026-12-05 | 1 | █ |
 | 2026-12-04 | 2 | ██ |
 | 2026-12-03 | 2 | ██ |
 | 2026-12-02 | 1 | █ |
@@ -171,7 +172,6 @@ Linked List              █░░░░░░░░░░░░░░░░░�
 | 2026-11-24 | 1 | █ |
 | 2026-11-23 | 1 | █ |
 | 2026-11-22 | 1 | █ |
-| 2026-11-21 | 1 | █ |
 
 ### 🧩 Latest Accepted Problems
 
@@ -182,10 +182,10 @@ Linked List              █░░░░░░░░░░░░░░░░░�
 ```text
 Current Streak : 38 days
 Best Streak    : 38 days
-Active Days    : 128
+Active Days    : 129
 ```
 
-> 🕐 Last synchronized: **2026-12-05 00:44 UTC**
+> 🕐 Last synchronized: **2026-12-05 23:54 UTC**
 
 <!-- LEETCODE-DASHBOARD:END -->
 
